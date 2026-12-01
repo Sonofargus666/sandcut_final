@@ -1,6 +1,6 @@
 # Sandcut
 
-Our team used a KUKA KR 10 R1440-2 to slice cylinders of colored sand. As each layer separates, it curls and collects at the base. We developed the project in Rhino 8, Grasshopper and KUKA|prc.
+Used a KUKA KR 10 R1440-2 to slice cylinders of colored sand. As each layer separates, it curls and collects at the base. We developed the project in Rhino 8, Grasshopper and KUKA|prc.
 
 https://github.com/user-attachments/assets/b1ce8123-5e88-47d5-af61-4326e0c81b6d
 
