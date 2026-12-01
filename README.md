@@ -2,9 +2,9 @@
 
 Our team used a KUKA KR 10 R1440-2 to slice cylinders of colored sand. As each layer separates, it curls and collects at the base. We developed the project in Rhino 8, Grasshopper and KUKA|prc.
 
-[![The robot slicing the blue sand cylinder](media/sandcut-preview.jpg)](media/sandcut_final.mp4)
+https://github.com/user-attachments/assets/b1ce8123-5e88-47d5-af61-4326e0c81b6d
 
-[Watch both lab recordings (1 min 35 s)](media/sandcut_final.mp4)
+[Download the full video (MP4, 1 min 35 s)](https://github.com/Sonofargus666/sandcut_final/raw/refs/heads/main/media/sandcut_final.mp4) · [Still frame](media/sandcut-preview.jpg)
 
 | Start | Recording |
 | --- | --- |
